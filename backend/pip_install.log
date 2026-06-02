@@ -1,0 +1,184 @@
+Collecting fastapi==0.115.0 (from -r requirements.txt (line 1))
+  Using cached fastapi-0.115.0-py3-none-any.whl.metadata (27 kB)
+Collecting uvicorn==0.30.6 (from uvicorn[standard]==0.30.6->-r requirements.txt (line 2))
+  Using cached uvicorn-0.30.6-py3-none-any.whl.metadata (6.6 kB)
+Collecting sqlalchemy==2.0.35 (from -r requirements.txt (line 3))
+  Using cached SQLAlchemy-2.0.35-py3-none-any.whl.metadata (9.6 kB)
+Collecting aiosqlite==0.20.0 (from -r requirements.txt (line 4))
+  Using cached aiosqlite-0.20.0-py3-none-any.whl.metadata (4.3 kB)
+Collecting asyncpg>=0.30.0 (from -r requirements.txt (line 5))
+  Using cached asyncpg-0.31.0-cp314-cp314-win_amd64.whl.metadata (4.5 kB)
+Collecting aiomysql==0.2.0 (from -r requirements.txt (line 6))
+  Using cached aiomysql-0.2.0-py3-none-any.whl.metadata (11 kB)
+Collecting pydantic==2.9.2 (from -r requirements.txt (line 7))
+  Using cached pydantic-2.9.2-py3-none-any.whl.metadata (149 kB)
+Collecting pydantic-settings==2.5.2 (from -r requirements.txt (line 8))
+  Using cached pydantic_settings-2.5.2-py3-none-any.whl.metadata (3.5 kB)
+Collecting python-jose==3.3.0 (from python-jose[cryptography]==3.3.0->-r requirements.txt (line 9))
+  Using cached python_jose-3.3.0-py2.py3-none-any.whl.metadata (5.4 kB)
+Collecting bcrypt==4.2.1 (from -r requirements.txt (line 10))
+  Using cached bcrypt-4.2.1-cp39-abi3-win_amd64.whl.metadata (10 kB)
+Collecting cryptography==43.0.1 (from -r requirements.txt (line 11))
+  Using cached cryptography-43.0.1-cp39-abi3-win_amd64.whl.metadata (5.4 kB)
+Collecting slowapi==0.1.9 (from -r requirements.txt (line 12))
+  Using cached slowapi-0.1.9-py3-none-any.whl.metadata (3.0 kB)
+Collecting python-dotenv==1.0.1 (from -r requirements.txt (line 13))
+  Using cached python_dotenv-1.0.1-py3-none-any.whl.metadata (23 kB)
+Collecting pytest==8.3.3 (from -r requirements.txt (line 14))
+  Using cached pytest-8.3.3-py3-none-any.whl.metadata (7.5 kB)
+Collecting pytest-asyncio==0.24.0 (from -r requirements.txt (line 15))
+  Using cached pytest_asyncio-0.24.0-py3-none-any.whl.metadata (3.9 kB)
+Collecting starlette<0.39.0,>=0.37.2 (from fastapi==0.115.0->-r requirements.txt (line 1))
+  Using cached starlette-0.38.6-py3-none-any.whl.metadata (6.0 kB)
+Requirement already satisfied: typing-extensions>=4.8.0 in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from fastapi==0.115.0->-r requirements.txt (line 1)) (4.15.0)
+Collecting annotated-types>=0.6.0 (from pydantic==2.9.2->-r requirements.txt (line 7))
+  Using cached annotated_types-0.7.0-py3-none-any.whl.metadata (15 kB)
+Collecting pydantic-core==2.23.4 (from pydantic==2.9.2->-r requirements.txt (line 7))
+  Using cached pydantic_core-2.23.4.tar.gz (402 kB)
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Installing backend dependencies: started
+  Installing backend dependencies: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Collecting click>=7.0 (from uvicorn==0.30.6->uvicorn[standard]==0.30.6->-r requirements.txt (line 2))
+  Using cached click-8.4.1-py3-none-any.whl.metadata (2.6 kB)
+Requirement already satisfied: h11>=0.8 in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from uvicorn==0.30.6->uvicorn[standard]==0.30.6->-r requirements.txt (line 2)) (0.16.0)
+Collecting PyMySQL>=1.0 (from aiomysql==0.2.0->-r requirements.txt (line 6))
+  Using cached pymysql-1.2.0-py3-none-any.whl.metadata (4.3 kB)
+Collecting ecdsa!=0.15 (from python-jose==3.3.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 9))
+  Using cached ecdsa-0.19.2-py2.py3-none-any.whl.metadata (29 kB)
+Collecting rsa (from python-jose==3.3.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 9))
+  Using cached rsa-4.9.1-py3-none-any.whl.metadata (5.6 kB)
+Collecting pyasn1 (from python-jose==3.3.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 9))
+  Using cached pyasn1-0.6.3-py3-none-any.whl.metadata (8.4 kB)
+Requirement already satisfied: cffi>=1.12 in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from cryptography==43.0.1->-r requirements.txt (line 11)) (2.0.0)
+Collecting limits>=2.3 (from slowapi==0.1.9->-r requirements.txt (line 12))
+  Using cached limits-5.8.0-py3-none-any.whl.metadata (10 kB)
+Collecting iniconfig (from pytest==8.3.3->-r requirements.txt (line 14))
+  Using cached iniconfig-2.3.0-py3-none-any.whl.metadata (2.5 kB)
+Requirement already satisfied: packaging in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from pytest==8.3.3->-r requirements.txt (line 14)) (26.0)
+Collecting pluggy<2,>=1.5 (from pytest==8.3.3->-r requirements.txt (line 14))
+  Using cached pluggy-1.6.0-py3-none-any.whl.metadata (4.8 kB)
+Requirement already satisfied: colorama in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from pytest==8.3.3->-r requirements.txt (line 14)) (0.4.6)
+Collecting httptools>=0.5.0 (from uvicorn[standard]==0.30.6->-r requirements.txt (line 2))
+  Using cached httptools-0.8.0-cp314-cp314-win_amd64.whl.metadata (3.7 kB)
+Requirement already satisfied: pyyaml>=5.1 in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from uvicorn[standard]==0.30.6->-r requirements.txt (line 2)) (6.0.3)
+Collecting watchfiles>=0.13 (from uvicorn[standard]==0.30.6->-r requirements.txt (line 2))
+  Using cached watchfiles-1.2.0-cp314-cp314-win_amd64.whl.metadata (5.0 kB)
+Collecting websockets>=10.4 (from uvicorn[standard]==0.30.6->-r requirements.txt (line 2))
+  Using cached websockets-16.0-cp314-cp314-win_amd64.whl.metadata (7.0 kB)
+Requirement already satisfied: anyio<5,>=3.4.0 in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from starlette<0.39.0,>=0.37.2->fastapi==0.115.0->-r requirements.txt (line 1)) (4.12.1)
+Requirement already satisfied: idna>=2.8 in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from anyio<5,>=3.4.0->starlette<0.39.0,>=0.37.2->fastapi==0.115.0->-r requirements.txt (line 1)) (3.11)
+Requirement already satisfied: pycparser in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from cffi>=1.12->cryptography==43.0.1->-r requirements.txt (line 11)) (3.0)
+Requirement already satisfied: six>=1.9.0 in c:\users\randi\appdata\local\python\pythoncore-3.14-64\lib\site-packages (from ecdsa!=0.15->python-jose==3.3.0->python-jose[cryptography]==3.3.0->-r requirements.txt (line 9)) (1.17.0)
+Collecting deprecated>=1.2 (from limits>=2.3->slowapi==0.1.9->-r requirements.txt (line 12))
+  Using cached deprecated-1.3.1-py2.py3-none-any.whl.metadata (5.9 kB)
+Collecting wrapt<3,>=1.10 (from deprecated>=1.2->limits>=2.3->slowapi==0.1.9->-r requirements.txt (line 12))
+  Using cached wrapt-2.2.1-cp314-cp314-win_amd64.whl.metadata (7.6 kB)
+Using cached fastapi-0.115.0-py3-none-any.whl (94 kB)
+Using cached pydantic-2.9.2-py3-none-any.whl (434 kB)
+Using cached uvicorn-0.30.6-py3-none-any.whl (62 kB)
+Using cached SQLAlchemy-2.0.35-py3-none-any.whl (1.9 MB)
+Using cached aiosqlite-0.20.0-py3-none-any.whl (15 kB)
+Using cached aiomysql-0.2.0-py3-none-any.whl (44 kB)
+Using cached pydantic_settings-2.5.2-py3-none-any.whl (26 kB)
+Using cached python_jose-3.3.0-py2.py3-none-any.whl (33 kB)
+Using cached bcrypt-4.2.1-cp39-abi3-win_amd64.whl (153 kB)
+Using cached cryptography-43.0.1-cp39-abi3-win_amd64.whl (3.1 MB)
+Using cached slowapi-0.1.9-py3-none-any.whl (14 kB)
+Using cached python_dotenv-1.0.1-py3-none-any.whl (19 kB)
+Using cached pytest-8.3.3-py3-none-any.whl (342 kB)
+Using cached pytest_asyncio-0.24.0-py3-none-any.whl (18 kB)
+Using cached pluggy-1.6.0-py3-none-any.whl (20 kB)
+Using cached starlette-0.38.6-py3-none-any.whl (71 kB)
+Using cached asyncpg-0.31.0-cp314-cp314-win_amd64.whl (604 kB)
+Using cached annotated_types-0.7.0-py3-none-any.whl (13 kB)
+Using cached click-8.4.1-py3-none-any.whl (116 kB)
+Using cached ecdsa-0.19.2-py2.py3-none-any.whl (150 kB)
+Using cached httptools-0.8.0-cp314-cp314-win_amd64.whl (92 kB)
+Using cached limits-5.8.0-py3-none-any.whl (60 kB)
+Using cached deprecated-1.3.1-py2.py3-none-any.whl (11 kB)
+Using cached wrapt-2.2.1-cp314-cp314-win_amd64.whl (81 kB)
+Using cached pymysql-1.2.0-py3-none-any.whl (45 kB)
+Using cached watchfiles-1.2.0-cp314-cp314-win_amd64.whl (288 kB)
+Using cached websockets-16.0-cp314-cp314-win_amd64.whl (178 kB)
+Using cached iniconfig-2.3.0-py3-none-any.whl (7.5 kB)
+Using cached pyasn1-0.6.3-py3-none-any.whl (83 kB)
+Using cached rsa-4.9.1-py3-none-any.whl (34 kB)
+Building wheels for collected packages: pydantic-core
+  Building wheel for pydantic-core (pyproject.toml): started
+  Building wheel for pydantic-core (pyproject.toml): finished with status 'error'
+  error: subprocess-exited-with-error
+  
+  Building wheel for pydantic-core (pyproject.toml) did not run successfully.
+  exit code: 1
+  
+  [52 lines of output]
+  Python reports SOABI: cp314-win_amd64
+  Computed rustc target triple: x86_64-pc-windows-msvc
+  Installation directory: C:\Users\Randi\AppData\Local\puccinialin\puccinialin\Cache
+  Rustup already downloaded
+  Installing rust to C:\Users\Randi\AppData\Local\puccinialin\puccinialin\Cache\rustup
+  warn: It looks like you have an existing rustup settings file at:
+  warn: C:\Users\Randi\AppData\Local\puccinialin\puccinialin\Cache\rustup\settings.toml
+  warn: Rustup will install the default toolchain as specified in the settings file,
+  warn: instead of the one inferred from the default host triple.
+  warn: installing msvc toolchain without its prerequisites
+  info: profile set to minimal
+  info: setting default host triple to x86_64-pc-windows-msvc
+  warn: Updating existing toolchain, profile choice will be ignored
+  info: syncing channel updates for stable-x86_64-pc-windows-msvc
+  info: default toolchain set to stable-x86_64-pc-windows-msvc
+  Checking if cargo is installed
+  cargo 1.96.0 (30a34c682 2026-05-25)
+  Rust not found, installing into a temporary directory
+  Running `maturin pep517 build-wheel -i C:\Users\Randi\AppData\Local\Python\pythoncore-3.14-64\python.exe --compatibility off`
+  ðŸ“¦ Including license file `LICENSE`
+  ðŸ\x8d¹ Building a mixed python/rust project
+  ðŸ\x90\x8d Found CPython 3.14 at C:\Users\Randi\AppData\Local\Python\pythoncore-3.14-64\python.exe
+  ðŸ”— Found pyo3 bindings
+  ðŸ“¡ Using build options features, bindings from pyproject.toml
+     Compiling proc-macro2 v1.0.86
+     Compiling unicode-ident v1.0.12
+     Compiling target-lexicon v0.12.14
+     Compiling cc v1.0.101
+     Compiling once_cell v1.19.0
+     Compiling autocfg v1.3.0
+     Compiling stable_deref_trait v1.2.0
+     Compiling heck v0.5.0
+     Compiling litemap v0.7.3
+     Compiling version_check v0.9.5
+     Compiling writeable v0.5.5
+  error: linker `link.exe` not found
+    |
+    = note: program not found
+  
+  note: the msvc targets depend on the msvc linker but `link.exe` was not found
+  
+  note: please ensure that Visual Studio 2017 or later, or Build Tools for Visual Studio were installed with the Visual C++ option
+  
+  note: VS Code is a different product, and is not sufficient
+  
+  error: could not compile `proc-macro2` (build script) due to 1 previous error
+  warning: build failed, waiting for other jobs to finish...
+  error: could not compile `target-lexicon` (build script) due to 1 previous error
+  ðŸ’¥ maturin failed
+    Caused by: Failed to build a native library through cargo
+    Caused by: Cargo build finished with "exit code: 101": `"cargo" "rustc" "--profile" "release" "--features" "pyo3/extension-module" "--message-format" "json-render-diagnostics" "--manifest-path" "C:\\Users\\Randi\\AppData\\Local\\Temp\\pip-install-gm12wwvc\\pydantic-core_a7174c5308914a42af21c9b834a1b25c\\Cargo.toml" "--lib" "--crate-type" "cdylib"`
+  Error: command ['maturin', 'pep517', 'build-wheel', '-i', 'C:\\Users\\Randi\\AppData\\Local\\Python\\pythoncore-3.14-64\\python.exe', '--compatibility', 'off'] returned non-zero exit status 1
+  [end of output]
+  
+  note: This error originates from a subprocess, and is likely not a problem with pip.
+  ERROR: Failed building wheel for pydantic-core
+Failed to build pydantic-core
+
+[notice] A new release of pip is available: 25.3 -> 26.1.2
+[notice] To update, run: C:\Users\Randi\AppData\Local\Python\pythoncore-3.14-64\python.exe -m pip install --upgrade pip
+error: failed-wheel-build-for-install
+
+Failed to build installable wheels for some pyproject.toml based projects
+
+pydantic-core
